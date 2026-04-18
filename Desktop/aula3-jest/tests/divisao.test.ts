@@ -1,5 +1,11 @@
 import {divisao} from '../src/Divisao'
 
-test('deve dividir dois numeros', () => {
-    expect(divisao(2,2)).toBe(1)
+describe('Função dividir', () => {
+    it('deve dividir corretamente', () => {
+        expect(divisao(10,2)).toBe(5)
+    })
+
+    it('Deve lançãr erro ao dividir por zero', () => {
+        expect( divisao(10, 0)).toThrow()
+    })
 })
